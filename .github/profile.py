@@ -60,9 +60,16 @@ def totals():
         if len(repos) < 100:
             break
         page += 1
-    with urlopen(f"https://komarev.com/ghpvc/?username={OWNER}&style=flat-square", timeout=15) as response:
-        badge = response.read().decode()
-    views = int(re.findall(r"<text[^>]*>([0-9,]+)</text>", badge)[-1].replace(",", ""))
+    cache = Path("assets/views.txt")
+    try:
+        with urlopen(f"https://komarev.com/ghpvc/?username={OWNER}&style=flat-square", timeout=15) as response:
+            badge = response.read().decode()
+        views = int(re.findall(r"<text[^>]*>([0-9,]+)</text>", badge)[-1].replace(",", ""))
+    except (OSError, IndexError, ValueError):
+        print("View service unavailable. Keeping the previous estimate.")
+        views = int(cache.read_text())
+    else:
+        cache.write_text(f"{views}\n")
     return result["total_count"], stars, views
 
 def draw(values):
