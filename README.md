@@ -1,15 +1,17 @@
-<img src="assets/rooftop.gif" width="100%" alt="Mukundh · Full stack and AI. A pixel cat watches the city under a shooting star.">
+<img src="assets/ideation.gif" width="100%" alt="Mukundh · Ideation Engineer. A pixel cat watches the city under a shooting star.">
 
-I'm **Mukundh A P**, a full-stack developer. I build desktop apps and web tools for clients. Lately, I've been exploring how to make AI useful in everyday work.
+<p align="center">
+  I'm <strong>Mukundh A P</strong>, an ideation engineer learning data science.
+</p>
 
-[Portfolio](https://portfolio-lac-nu-82.vercel.app) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/mukundh-a-p/) &nbsp;·&nbsp; **Smart India Hackathon 2024 winner**
+<p align="center">
+  <a href="https://portfolio-lac-nu-82.vercel.app">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://mukundh.itch.io/">itch.io</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/mukundh-a-p/">LinkedIn</a>
+</p>
 
-### Selected projects
-
-[**Slot**](https://github.com/MukundhArul/slot) &nbsp; Plan your day in time blocks and run focus sessions offline.<br>
-[**Nyx**](https://github.com/MukundhArul/Nyx) &nbsp; A little desktop pet that reacts to how you work.<br>
-[**Mimir AI**](https://github.com/MukundhArul/Mimir-AI) &nbsp; Ask questions about documents in multiple languages.
-
-### Toolkit
-
-`TypeScript` `React` `Python` `FastAPI` `Tauri` `PyTorch`
+<p align="center">
+  <a href="https://github.com/search?q=author%3AMukundhArul&amp;type=commits"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fcommits%3Fq%3Dauthor%253AMukundhArul%26per_page%3D1&amp;query=%24.total_count&amp;label=Public%20commits&amp;color=67528b&amp;style=flat-square" alt="Public commits indexed by GitHub"></a>
+  <a href="https://github.com/MukundhArul?tab=repositories&amp;sort=stargazers"><img src="https://img.shields.io/github/stars/MukundhArul?label=Stars%20earned&amp;color=67528b&amp;style=flat-square" alt="Stars earned on public repositories"></a>
+  <img src="https://komarev.com/ghpvc/?username=MukundhArul&amp;label=Profile%20views&amp;color=67528b&amp;style=flat-square" alt="Estimated profile views">
+</p>
