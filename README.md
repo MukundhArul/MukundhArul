@@ -5,13 +5,11 @@
 </p>
 
 <p align="center">
-  <a href="https://portfolio-lac-nu-82.vercel.app">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://mukundh.itch.io/">itch.io</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/mukundh-a-p/">LinkedIn</a>
+  <a href="https://portfolio-lac-nu-82.vercel.app"><img src="assets/portfolio.svg" width="24%" alt="Portfolio"></a>&nbsp;
+  <a href="https://mukundh.itch.io/"><img src="assets/itch.io.svg" width="24%" alt="itch.io"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/mukundh-a-p/"><img src="assets/linkedin.svg" width="24%" alt="LinkedIn"></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/search?q=author%3AMukundhArul&amp;type=commits"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fcommits%3Fq%3Dauthor%253AMukundhArul%26per_page%3D1&amp;query=%24.total_count&amp;label=Public%20commits&amp;color=67528b&amp;style=flat-square" alt="Public commits indexed by GitHub"></a>
-  <a href="https://github.com/MukundhArul?tab=repositories&amp;sort=stargazers"><img src="https://img.shields.io/github/stars/MukundhArul?label=Stars%20earned&amp;color=67528b&amp;style=flat-square" alt="Stars earned on public repositories"></a>
-  <img src="https://komarev.com/ghpvc/?username=MukundhArul&amp;label=Profile%20views&amp;color=67528b&amp;style=flat-square" alt="Estimated profile views">
-</p>
+<img src="assets/stats.svg" width="100%" alt="All-time public commits, stars earned on public repositories and estimated profile views">
+
+<p align="center"><sub>Public GitHub activity · Updated daily · Views are estimates</sub><img src="https://komarev.com/ghpvc/?username=MukundhArul&amp;style=pixel" width="1" height="1" alt=""></p>
