@@ -87,4 +87,3 @@ def draw(values):
 
 if __name__ == "__main__":
     draw(totals())
-
