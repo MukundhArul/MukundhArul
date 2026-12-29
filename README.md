@@ -1,7 +1,7 @@
-<img src="assets/ideation.gif" width="100%" alt="Mukundh · Ideation Engineer. A pixel cat watches the city under a shooting star.">
+<img src="assets/morning.gif" width="100%" alt="Mukundh · Ideation Engineer. A ginger cat in a red Ferrari cap greets the morning on a rooftop.">
 
 <p align="center">
-  <img src="assets/bio.svg" width="68%" alt="Mukundh A P - Ideation engineer learning data science">
+  <img src="assets/bio.svg" width="43%" alt="Learning data science">
 </p>
 
 <p align="center">

@@ -21,7 +21,7 @@ FONT = {
     "6":"0e10101e11110e","7":"1f010204080808","8":"0e11110e11110e",
     "9":"0e11110f01010e",
 }
-CREAM, PEACH, LILAC = "fff2df", "ffad92", "c0acf0"
+CREAM, PEACH, LILAC = "263952", "bf2337", "654238"
 
 def path(color, data):
     return f'<path fill="#{color}" d="{data}"/>'
@@ -42,7 +42,7 @@ def text(label, cx, y, color, size=1):
 def save(name, w, h, content):
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{3*w}" height="{3*h}" '
            f'viewBox="0 0 {w} {h}" shape-rendering="crispEdges">\n'
-           f'<path fill="#191735" d="M3 0H{w-3}v2h2v1h1V{h-3}h-1v1h-2v2H3v-2H1v-1H0V3h1V2h2Z"/>\n'
+           f'<path fill="#fff0d8" d="M3 0H{w-3}v2h2v1h1V{h-3}h-1v1h-2v2H3v-2H1v-1H0V3h1V2h2Z"/>\n'
            + "\n".join(content) + "\n</svg>\n")
     Path(f"assets/{name}.svg").write_text(svg, encoding="utf8")
 
@@ -80,8 +80,8 @@ def draw(values):
         ("linkedin","110000000 110000000 000000000 110110110 110111011 110110011 110110011 110110011"),
     ]:
         save(name,84,21,[pixels(icon.split(),8,6,PEACH),text(name.upper(),49,7,CREAM)])
-    save("bio", 240, 17, [text("MUKUNDH A P  +  LEARNING DATA SCIENCE",120,5,PEACH)])
-    body = [path("47396a","M120 12h1v32h-1zM240 12h1v32h-1z")]
+    save("bio", 146, 17, [text("LEARNING DATA SCIENCE",73,5,PEACH)])
+    body = [path("eac9ab","M120 12h1v32h-1zM240 12h1v32h-1z")]
     icons = [
         "000111000 001000100 010000010 110000011 010000010 001000100 000111000",
         "000010000 000111000 111111111 011111110 001111100 011101110 011000110",
