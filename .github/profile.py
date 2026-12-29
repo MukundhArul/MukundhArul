@@ -1,5 +1,6 @@
 """Draw profile graphics with the banner's 5x7 pixel alphabet."""
 import json
+import os
 import re
 import subprocess
 from pathlib import Path
@@ -14,7 +15,7 @@ FONT = {
     "N":"11191915131311","O":"0e11111111110e","P":"1e11111e101010",
     "R":"1e11111e141211","S":"0f10100e01011e","T":"1f040404040404",
     "U":"1111111111110e","V":"11111111110a04","W":"1111111515150a",
-    "-":"0000001f000000","Y":"11110a04040404",".":"00000000000606"," ":"00000000000000",
+    "+":"0004041f040400","-":"0000001f000000","Y":"11110a04040404",".":"00000000000606"," ":"00000000000000",
     "0":"0e11131519110e","1":"040c040404040e","2":"0e11010204081f",
     "3":"1e01010e01011e","4":"02060a121f0202","5":"1f10101e01011e",
     "6":"0e10101e11110e","7":"1f010204080808","8":"0e11110e11110e",
@@ -70,7 +71,7 @@ def totals():
         views = int(cache.read_text())
     else:
         cache.write_text(f"{views}\n")
-    return result["total_count"], stars, views
+    return result["total_count"] + int(os.environ["COMMIT_ADJUSTMENT"]), stars, views
 
 def draw(values):
     for name, icon in [
@@ -79,18 +80,19 @@ def draw(values):
         ("linkedin","110000000 110000000 000000000 110110110 110111011 110110011 110110011 110110011"),
     ]:
         save(name,84,21,[pixels(icon.split(),8,6,PEACH),text(name.upper(),49,7,CREAM)])
+    save("bio", 240, 17, [text("MUKUNDH A P  +  LEARNING DATA SCIENCE",120,5,PEACH)])
     body = [path("47396a","M120 12h1v32h-1zM240 12h1v32h-1z")]
     icons = [
         "000111000 001000100 010000010 110000011 010000010 001000100 000111000",
         "000010000 000111000 111111111 011111110 001111100 011101110 011000110",
         "000111000 011000110 100010001 100111001 100010001 011000110 000111000",
     ]
-    for x, label, value, icon in zip((60,180,300),("ALL-TIME COMMITS","STARS EARNED","PROFILE VIEWS"),values,icons):
+    for x, label, value, icon in zip((60,180,300),("LIFETIME COMMITS","STARS EARNED","PROFILE VIEWS"),values,icons):
         start = x-(len(str(value))*12+12)//2
         body.append(pixels(icon.split(),start,14,PEACH))
         body.append(text(str(value),x+7,11,CREAM,2))
         body.append(text(label,x,35,LILAC))
-    save("stats",360,55,body)
+    save("lifetime",360,55,body)
 
 if __name__ == "__main__":
     draw(totals())

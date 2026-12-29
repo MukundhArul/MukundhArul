@@ -13,6 +13,7 @@ jobs:
       - name: Draw pixel metrics
         run: python3 .github/profile.py
         env:
+          COMMIT_ADJUSTMENT: ${{ secrets.COMMIT_ADJUSTMENT }}
           GH_TOKEN: ${{ github.token }}
       - name: Publish changed graphics
         run: |
