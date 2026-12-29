@@ -1,4 +1,4 @@
-<img src="assets/morning.gif" width="100%" alt="Mukundh · Ideation Engineer. A ginger cat in a red Ferrari cap greets the morning on a rooftop.">
+<img src="assets/tabby.gif" width="100%" alt="Mukundh · Ideation Engineer. A ginger cat in a red Ferrari cap greets the morning on a rooftop.">
 
 <p align="center">
   <img src="assets/bio.svg" width="43%" alt="Learning data science">

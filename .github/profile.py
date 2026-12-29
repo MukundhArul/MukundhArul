@@ -49,10 +49,28 @@ def save(name, w, h, content):
 def github(endpoint):
     return json.loads(subprocess.check_output(["gh","api",endpoint]))
 
+def commit_total():
+    # Only extract the count. Never print or save any matching commit records.
+    token = os.environ.pop("PROFILE_STATS_TOKEN", "").strip()
+    scope = "" if token else "+is:public"
+    env = dict(os.environ)
+    if token:
+        env["GH_TOKEN"] = token
+    result = subprocess.run(
+        ["gh", "api", f"search/commits?q=author:{OWNER}{scope}&per_page=1",
+         "--jq", "select(.incomplete_results == false) | .total_count"],
+        capture_output=True, text=True, env=env, timeout=60,
+    )
+    count = result.stdout.strip()
+    if result.returncode or not count.isdecimal():
+        raise RuntimeError("Commit count unavailable. Check token access or retry later.")
+    if token:
+        return int(count)
+    return int(count) + int(os.environ["COMMIT_ADJUSTMENT"])
+
+
 def totals():
-    result = github(f"search/commits?q=author:{OWNER}+is:public&per_page=1")
-    if result["incomplete_results"]:
-        raise RuntimeError("Incomplete GitHub search")
+    commits = commit_total()
     stars = 0
     page = 1
     while True:
@@ -71,7 +89,7 @@ def totals():
         views = int(cache.read_text())
     else:
         cache.write_text(f"{views}\n")
-    return result["total_count"] + int(os.environ["COMMIT_ADJUSTMENT"]), stars, views
+    return commits, stars, views
 
 def draw(values):
     for name, icon in [
